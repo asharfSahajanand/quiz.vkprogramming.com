@@ -132,7 +132,7 @@ function checkAnswer(selectedAnswer, index) {
 
 // Function to move to the next question
 function nextQuestion() {
-  InterForQuestion();
+  // InterForQuestion();
   resultElement.style.display = "none";
   currentQuestionIndex++;
   let counting = currentQuestionIndex;
@@ -158,25 +158,25 @@ function nextQuestion() {
 // Start the quiz when the script runs
 startQuiz();
 
-function InterForQuestion() {
-  if (typeof adBreak !== "function") {
-    window.location.href = url;
-    return;
-  }
+// function InterForQuestion() {
+//   if (typeof adBreak !== "function") {
+//     window.location.href = url;
+//     return;
+//   }
 
-  adBreak({
-    type: "start",
-    name: "page_transition",
+//   adBreak({
+//     type: "start",
+//     name: "page_transition",
 
-    beforeAd: () => {
-      console.log("Ad about to show");
-    },
+//     beforeAd: () => {
+//       console.log("Ad about to show");
+//     },
 
-    adBreakDone: (placementInfo) => {
-      console.log("Status:", placementInfo.breakStatus);
+//     adBreakDone: (placementInfo) => {
+//       console.log("Status:", placementInfo.breakStatus);
 
-      // ALWAYS navigate after
-      window.location.href = url;
-    },
-  });
-}
+//       // ALWAYS navigate after
+//       window.location.href = url;
+//     },
+//   });
+// }
